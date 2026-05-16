@@ -1,0 +1,14 @@
+All CAD components are made in Siemens NX and are uploaded as .prt files, when opened in other software it is not guaranteed that the files will work.
+
+Assemblies require defined load options to load correctly.
+
+Go to assembly load options in NX.
+
+Use search in folders with a path like this:
+
+Desktop\Solartracker Mechanical\…
+
+Save and reopen the assembly and it should work perfectly.
+
+All assembly conditions for the one uploaded are fully retrained and functional. 
+
